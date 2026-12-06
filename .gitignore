@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Artefak eksperimen besar (dibuat ulang oleh notebook)
+hasil/
+pilot_ckpt/
+adapter_*/
+*.safetensors
+*.bin
+*.pt
+korpus.pdf
+
+# Berkas sementara Office / OS
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
