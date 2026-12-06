@@ -155,7 +155,8 @@ Data lengkap (70 butir uji, 210 jawaban beserta skornya, contoh data latih, dan 
 
 - **Kode** (notebook) dilisensikan di bawah [MIT License](LICENSE).
 - **Laporan** (`laporan/`) dan **gambar** (`gambar/`) adalah karya tugas mata kuliah milik penulis, © 2026 Rusdiansyah Alief Prasetya. Boleh dibaca dan dikutip dengan menyebutkan sumber, tetapi tidak boleh disalin atau dikumpulkan ulang sebagai karya orang lain.
-- Korpus Peraturan Rektor UB No. 82 Tahun 2024 adalah dokumen publik milik Universitas Brawijaya; notebook mengunduhnya langsung dari sumber resmi. Kutipan pendek dari peraturan tersebut muncul di file hasil sebagai bukti jawaban.
+- Korpus Peraturan Rektor UB No. 82 Tahun 2024 adalah dokumen publik milik Universitas Brawijaya dan tidak disertakan di repositori ini; notebook mengunduhnya langsung dari sumber resmi. Kutipan pendek dari peraturan tersebut muncul di file hasil sebagai bukti jawaban.
+- Model Qwen2.5 dan multilingual-e5-base tunduk pada lisensinya masing-masing.
 
 ## Sitasi
 
