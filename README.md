@@ -14,6 +14,8 @@ Mini project mata kuliah **Metodologi Penelitian dan Penulisan Ilmiah**, Program
 | **Retriever** | `intfloat/multilingual-e5-base` + FAISS (top-k = 4) |
 | **Fine-tuning** | QLoRA 4-bit (r = 16, α = 32), 3 epoch |
 | **Laporan** | [`laporan/Laporan_MiniProject.pdf`](laporan/Laporan_MiniProject.pdf) |
+| **Google Drive** | [Folder hasil pilot](https://drive.google.com/drive/folders/1E2oA8zgtJw4G48hXE6ICSaIO2ojh8V8d) · [Arsip hasil (.zip)](https://drive.google.com/file/d/1_LNIpzY6VEq8amQHba6NEkK2c32jRQyK/view) |
+| **Google Colab** | [Buka notebook di Colab](https://colab.research.google.com/drive/1KQQYBbKLaZPgaZdetHpGlwDQ6J0liYkG) |
 
 ---
 
@@ -113,6 +115,8 @@ Dijalankan pada Google Colab, GPU **Tesla T4 16 GB**.
 - P2 mempertahankan kemampuan menolak (70%), menghasilkan jawaban paling ringkas, dan latensi terendah (1,58 s), tetapi juga menolak 6 pertanyaan yang sebenarnya dapat dijawab.
 - Perbaikan untuk penelitian utama: data uji dinaikkan menjadi 150 butir dengan pemeriksaan manual, penyesuaian epoch/proporsi data tanpa *oracle* karena indikasi *overfitting* P2 (loss 0,20), LLM evaluator dari keluarga model berbeda, dan pelaporan kinerja retriever secara terpisah.
 
+Seluruh keluaran run (dataset QA, adapter, jawaban, skor) juga tersedia di [folder Google Drive](https://drive.google.com/drive/folders/1E2oA8zgtJw4G48hXE6ICSaIO2ojh8V8d) dan [arsip .zip](https://drive.google.com/file/d/1_LNIpzY6VEq8amQHba6NEkK2c32jRQyK/view).
+
 Data lengkap (70 butir uji, 210 jawaban beserta skornya, contoh data latih, dan ringkasan statistik) ada di [`hasil_pilot/hasil_pilot_lengkap.json`](hasil_pilot/hasil_pilot_lengkap.json).
 
 ## Struktur Repositori
@@ -139,6 +143,10 @@ Data lengkap (70 butir uji, 210 jawaban beserta skornya, contoh data latih, dan 
 ```
 
 ## Cara Menjalankan di Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1KQQYBbKLaZPgaZdetHpGlwDQ6J0liYkG)
+
+Cara tercepat: klik tombol di atas, lalu **File → Save a copy in Drive** agar punya salinan sendiri. Atau ikuti langkah manual berikut.
 
 1. Buka [Google Colab](https://colab.research.google.com/) → **File → Upload notebook**, lalu pilih `notebook/Pilot_FineTuning_SLM_RAG.ipynb`
    (atau buka langsung dari GitHub: **File → Open notebook → GitHub**, tempel URL repositori ini).
